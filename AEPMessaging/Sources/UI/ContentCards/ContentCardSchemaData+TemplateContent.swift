@@ -14,7 +14,7 @@ import Foundation
 
 /// An extension of `ContentCardSchemaData` that provides methods and computed variables for extracting
 /// specific data elements from the content card schema.
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 extension ContentCardSchemaData {
     /// The template type of the content card.
     /// This property extracts the template type from the Adobe-specific metadata and converts it to

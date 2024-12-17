@@ -13,7 +13,7 @@
 import Foundation
 
 /// Protocol for customizing Content Card templates
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 public protocol ContentCardCustomizing {
     /// Implement this function to customize content cards with SmallImageTemplate
     func customize(template: SmallImageTemplate)

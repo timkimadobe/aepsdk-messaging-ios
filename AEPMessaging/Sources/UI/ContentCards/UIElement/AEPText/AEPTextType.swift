@@ -15,7 +15,7 @@
 #endif
 
 /// Defines the type of text and its default styling properties
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 enum AEPTextType {
     case title
     case body

@@ -13,7 +13,7 @@
 import Foundation
 
 /// An enumeration representing the types of content card templates.
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 public enum ContentCardTemplateType: String {
     case smallImage = "SmallImage"
     case unknown = "Unknown"

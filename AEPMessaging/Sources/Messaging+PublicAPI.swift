@@ -26,6 +26,7 @@ import UserNotifications
     ///   - response: UNNotificationResponse object which contains the payload and xdm informations.
     ///   - urlHandler: An optional closure to handle the actionable URL from the push notification.
     ///   - closure : An optional callback with `PushTrackingStatus` representing the tracking status of the interacted notification
+    #if os(iOS)
     @objc(handleNotificationResponse:urlHandler:closure:)
     static func handleNotificationResponse(_ response: UNNotificationResponse,
                                            urlHandler: ((URL) -> Bool)? = nil,
@@ -64,6 +65,7 @@ import UserNotifications
             })
         }
     }
+    #endif
 
     /// Initiates a network call to retrieve remote In-App Message definitions.
     static func refreshInAppMessages() {
@@ -161,6 +163,7 @@ import UserNotifications
     ///   - completion: The completion block to be executed with a boolean value determining if application was opened because of user's interaction with the notification.
     ///
     /// - Note: The completion handler is invoked asynchronously, so any code relying on the result should be placed within the completion handler or called from there.
+    #if os(iOS)
     private static func hasApplicationOpenedForResponse(_ response: UNNotificationResponse,
                                                         completion: @escaping (Bool) -> Void) {
         switch response.actionIdentifier {
@@ -188,6 +191,7 @@ import UserNotifications
             }
         }
     }
+    #endif
 
     /// Modifies the provided event data based on the user's response to a notification.
     ///
@@ -196,6 +200,7 @@ import UserNotifications
     ///   - response: The user's response to a notification, represented by a `UNNotificationResponse` object.
     ///   - urlHandler: An optional closure defined in the consumer app to  handle the actionable URL from the push notification.
     /// - Returns: The modified event data dictionary.
+    #if os(iOS)
     private static func addNotificationActionToEventData(_ eventData: [String: Any],
                                                          _ response: UNNotificationResponse,
                                                          _ urlHandler: ((URL) -> Bool)?) -> [String: Any] {
@@ -241,4 +246,5 @@ import UserNotifications
 
         return modifiedEventData
     }
+    #endif
 }

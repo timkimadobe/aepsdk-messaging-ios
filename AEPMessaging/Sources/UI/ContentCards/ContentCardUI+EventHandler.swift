@@ -13,7 +13,7 @@
 import Foundation
 import UIKit
 
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 extension ContentCardUI: TemplateEventHandler {
     /// Called when the templated content card is displayed to the user.
     func onDisplay() {

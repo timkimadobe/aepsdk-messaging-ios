@@ -15,7 +15,7 @@
 #endif
 
 /// A view that displays an button based on the provided `AEPButton` model.
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 struct AEPButtonView: View {
     /// The model containing the data about the button.
     @ObservedObject var model: AEPButton

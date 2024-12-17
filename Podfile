@@ -76,6 +76,15 @@ target 'MessagingDemoAppSwiftUI' do
   app_main
 end
 
+target 'MessagingDemoApptvOS' do
+  lib_main
+  pod 'AEPLifecycle'
+  pod 'AEPSignal'
+  pod 'AEPEdge'
+  pod 'AEPEdgeIdentity'
+  pod 'AEPEdgeConsent'
+end
+
 target 'UnitTests' do
   lib_main
   test_utils
@@ -104,4 +113,14 @@ end
 target 'E2EFunctionalTestApp' do
   app_main
   test_utils
+end
+
+post_install do |pi|
+  pi.pods_project.targets.each do |t|
+    t.build_configurations.each do |bc|
+        bc.build_settings['TVOS_DEPLOYMENT_TARGET'] = '12.0'
+        bc.build_settings['SUPPORTED_PLATFORMS'] = 'iphoneos iphonesimulator appletvos appletvsimulator'
+        bc.build_settings['TARGETED_DEVICE_FAMILY'] = "1,2,3"
+    end
+  end
 end

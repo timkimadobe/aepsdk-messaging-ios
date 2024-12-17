@@ -17,7 +17,7 @@
 #endif
 
 /// A utility class that manages caching of content card images associated with specific URLs.
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 enum ContentCardImageCache {
     /// The underlying cache used for storing images.
     private static let cache = Cache(name: MessagingConstants.Caches.CONTENT_CARD_UI_CACHE_NAME)

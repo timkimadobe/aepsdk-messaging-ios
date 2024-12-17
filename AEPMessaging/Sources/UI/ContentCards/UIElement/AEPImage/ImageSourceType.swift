@@ -13,7 +13,7 @@
 import Foundation
 
 /// The ImageSourceType enum is used to identify the source type of an image in the AEPImage model.
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 enum ImageSourceType {
     /// Indicates that the image is sourced from a URL.
     case url

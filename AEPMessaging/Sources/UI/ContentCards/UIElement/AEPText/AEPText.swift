@@ -17,7 +17,7 @@
 import Foundation
 
 // The model class representing the text UI element of the ContentCard.
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 public class AEPText: ObservableObject, AEPViewModel {
     /// The content of the text
     @Published public var content: String

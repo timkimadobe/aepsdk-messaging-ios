@@ -25,7 +25,7 @@
 ///
 /// - Note: This class is not intended to be used directly. Instead, use one of its subclasses
 ///   that provide specific template implementations.
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 public class BaseTemplate: ObservableObject {
     /// The background color of the content card.
     /// Use this property to set the background color for the content card.

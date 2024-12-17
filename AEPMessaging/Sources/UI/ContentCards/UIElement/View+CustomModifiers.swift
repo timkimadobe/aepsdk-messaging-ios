@@ -14,7 +14,7 @@
     import SwiftUI
 #endif
 
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 extension View {
     /// Applies an optional `AEPViewModifier` to the view.
     /// - Parameter modifier: An optional `AEPViewModifier` to apply to the view.

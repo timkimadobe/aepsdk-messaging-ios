@@ -15,7 +15,7 @@ import Foundation
 import XCTest
 @testable import AEPMessaging
 
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 class AEPDismissButtonTests: XCTestCase {
 
     let mockTemplate : MockTemplate = MockTemplate(ContentCardSchemaData.getEmpty())!

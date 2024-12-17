@@ -12,7 +12,7 @@
 
 import Foundation
 
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 public protocol ContentCardUIEventListening {
     /// Called when the templated content card appears on the screen
     func onDisplay(_ card: ContentCardUI)
@@ -35,7 +35,7 @@ public protocol ContentCardUIEventListening {
 
 /// Public extension of `ContentCardUIEventListening` protocol provides default implementations,
 /// making protocol methods optional for implementers.
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 public extension ContentCardUIEventListening {
     func onDisplay(_: ContentCardUI) {}
     func onDismiss(_: ContentCardUI) {}

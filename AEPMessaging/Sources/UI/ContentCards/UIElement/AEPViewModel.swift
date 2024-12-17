@@ -21,7 +21,7 @@
 /// This protocol is useful for creating a uniform interface for different view models that can generate SwiftUI views.
 /// All the UI elements `AEPText`, `AEPButton`, `AEPImage`, `AEPHStack`, and `AEPVStack`
 /// must conform to the `AEPModel` protocol.
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 protocol AEPViewModel {
     /// The type of view associated with this model.
     associatedtype Content: View
@@ -35,7 +35,7 @@ protocol AEPViewModel {
 /// This struct acts as a bridge, allowing you to  integrate any existing SwiftUI view into a
 /// system that expects view models adhering to the `AEPViewModel` protocol.
 /// Used in AEPStack to accept SwiftUI view's from public API and store them as `AEPViewModel`
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 struct AnyViewModel<Content: View>: AEPViewModel {
     /// The underlying SwiftUI view being adapted.
     let wrappedView: Content

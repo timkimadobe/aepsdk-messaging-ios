@@ -13,7 +13,7 @@
 import XCTest
 @testable import AEPMessaging
 
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 final class AEPButtonTests: XCTestCase {
     
     let mockTemplate : MockTemplate = MockTemplate(ContentCardSchemaData.getEmpty())!

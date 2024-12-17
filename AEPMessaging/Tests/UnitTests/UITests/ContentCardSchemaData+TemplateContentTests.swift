@@ -14,7 +14,7 @@ import Foundation
 import XCTest
 @testable import AEPMessaging
 
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 final class ContentCardSchemaDataTemplateTests: XCTestCase {
     
     let smallImageSchema = ContentCardTestUtil.createContentCardSchemaData(fromFile: "SmallImageTemplate")

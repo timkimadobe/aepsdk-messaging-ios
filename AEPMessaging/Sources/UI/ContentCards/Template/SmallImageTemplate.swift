@@ -22,7 +22,7 @@
 /// If the required `title` is missing from the schema data, the initialization fails.
 ///
 /// - Note: The `view` property is lazily initialized and represents the entire layout of the content card.
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 public class SmallImageTemplate: BaseTemplate, ContentCardTemplate {
     public var templateType: ContentCardTemplateType = .smallImage
 

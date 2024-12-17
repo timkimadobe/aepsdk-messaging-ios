@@ -11,7 +11,7 @@
 
 import Foundation
 
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 enum DismissButtonStyle: String {
     case simple
     case circle

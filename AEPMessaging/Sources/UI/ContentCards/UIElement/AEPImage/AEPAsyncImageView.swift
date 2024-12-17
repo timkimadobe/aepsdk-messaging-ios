@@ -17,7 +17,7 @@
 /// `AEPAsyncImage` provides a convenient way to load images asynchronously with built-in support for caching
 /// Use this view for displaying images from remote URLs, caching them to reduce redundant network requests,
 /// and seamlessly handling dark/light mode updates.
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 struct AEPAsyncImageView<Content>: View where Content: View {
     /// The model containing the data about the image.
     private let model: AEPImage

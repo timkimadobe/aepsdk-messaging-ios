@@ -14,7 +14,7 @@
     import SwiftUI
 #endif
 
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 struct AEPVStackView: View {
     /// The model containing the vertical stacks data
     @ObservedObject var model = AEPVStack()

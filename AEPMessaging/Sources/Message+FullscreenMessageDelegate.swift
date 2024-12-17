@@ -10,6 +10,7 @@
   governing permissions and limitations under the License.
   */
 
+#if os(iOS)
 import AEPServices
 import Foundation
 import UIKit
@@ -108,3 +109,4 @@ extension Message: FullscreenMessageDelegate {
         return true
     }
 }
+#endif

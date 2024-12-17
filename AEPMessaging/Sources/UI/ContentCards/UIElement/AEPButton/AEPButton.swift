@@ -16,7 +16,7 @@
 #endif
 
 // The model class representing the button UI element of the ContentCard.
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 public class AEPButton: ObservableObject, AEPViewModel {
     /// the text model for the button's label.
     @Published public var text: AEPText

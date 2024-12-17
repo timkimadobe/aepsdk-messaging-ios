@@ -19,7 +19,7 @@
 /// A view that displays an image based on the provided `AEPImage` model.
 /// The view supports images sourced from either a URL or a bundled resource.
 /// Additionally, the view adapts to light and dark modes, displaying the appropriate image based on the current interface style.
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 struct AEPImageView: View {
     /// The model containing the data about the image.
     @ObservedObject var model: AEPImage

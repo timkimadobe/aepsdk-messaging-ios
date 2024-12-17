@@ -14,7 +14,7 @@
 #endif
 
 /// A view that displays an button based on the provided `AEPDismissButton` model.
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 struct AEPDismissButtonView: View {
     /// The model containing the data about the button.
     @ObservedObject public var model: AEPDismissButton

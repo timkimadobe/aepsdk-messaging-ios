@@ -16,7 +16,7 @@
 
 import AEPServices
 
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 public class AEPDismissButton: ObservableObject, AEPViewModel {
     /// custom view modifier that can be applied to the dismiss button view.
     @Published public var modifier: AEPViewModifier?

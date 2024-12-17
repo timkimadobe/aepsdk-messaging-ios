@@ -14,7 +14,7 @@
     import SwiftUI
 #endif
 
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 struct AEPBundleImageView: View {
     /// The model containing the data about the image.
     private let model: AEPImage

@@ -24,7 +24,7 @@ enum UIConstants {
         static let LargeImage = "LargeImage"
         static let ImageOnly = "ImageOnly"
 
-        @available(iOS 15.0, *)
+        @available(iOS 15.0, tvOS 16.0, *)
         enum DefaultStyle {
             static let PADDING = 8.0
             enum Text {

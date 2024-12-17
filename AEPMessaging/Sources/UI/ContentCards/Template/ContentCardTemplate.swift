@@ -15,7 +15,7 @@
 #endif
 
 /// A protocol defining the requirements for content card templates.
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 public protocol ContentCardTemplate: BaseTemplate {
     associatedtype Content: View
 

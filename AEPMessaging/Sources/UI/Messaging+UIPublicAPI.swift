@@ -13,7 +13,7 @@
 import AEPServices
 import Foundation
 
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 public extension Messaging {
     /// Retrieves the content cards UI for a given surface.
     /// - Parameters:

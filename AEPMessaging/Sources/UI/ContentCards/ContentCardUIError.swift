@@ -13,7 +13,7 @@
 import Foundation
 
 /// An enum which describes different errors that ContentCardUI API's can return
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 public enum ContentCardUIError: Int, Error {
     public typealias RawValue = Int
     case dataUnavailable = 1

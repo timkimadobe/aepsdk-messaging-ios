@@ -112,6 +112,7 @@ extension InAppSchemaData {
     }
 }
 
+#if os(iOS)
 extension InAppSchemaData {
     func getMessageSettings(with parent: Any?) -> MessageSettings {
         guard let mobileParameters = mobileParameters else {
@@ -157,3 +158,4 @@ extension InAppSchemaData {
         return settings
     }
 }
+#endif

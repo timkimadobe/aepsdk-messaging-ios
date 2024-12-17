@@ -19,7 +19,7 @@ import Foundation
 ///
 /// AEPViewModifier provides a way to encapsulate and store view modifiers,
 /// allowing for dynamic application of modifiers to views.
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 public struct AEPViewModifier: ViewModifier {
     private let _body: (Content) -> any View
 

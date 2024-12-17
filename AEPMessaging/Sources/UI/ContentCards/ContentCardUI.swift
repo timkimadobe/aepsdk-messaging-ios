@@ -18,7 +18,7 @@ import AEPServices
 import Foundation
 
 /// ContentCardUI is a class that holds data for a content card and provides a SwiftUI view representation of that content.
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 public class ContentCardUI: Identifiable {
     /// The underlying data model for the content card.
     let proposition: Proposition

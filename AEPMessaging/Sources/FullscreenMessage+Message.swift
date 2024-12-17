@@ -10,6 +10,7 @@
  governing permissions and limitations under the License.
  */
 
+#if os(iOS)
 import AEPServices
 import Foundation
 
@@ -19,3 +20,4 @@ public extension FullscreenMessage {
         settings?.parent as? Message
     }
 }
+#endif

@@ -13,7 +13,7 @@
 import SwiftUI
 @testable import AEPMessaging
 
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 class MockTemplate : BaseTemplate, ContentCardTemplate {
     public var templateType: ContentCardTemplateType = .smallImage
     public lazy var view: some View = EmptyView()

@@ -17,7 +17,7 @@
 import AEPServices
 import Foundation
 
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 public class AEPStack: ObservableObject {
     /// An array of child view models of the  stack, each conforming to `AEPViewModel`.
     ///  TODO : Synchronize access to this array from various threads.

@@ -17,7 +17,7 @@
 import Foundation
 
 /// A model class representing a vertical stack used for Content Cards
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 public class AEPVStack: AEPStack, AEPViewModel {
     /// The horizontal alignment of child views in the vertical stack.
     @Published public var alignment: HorizontalAlignment = UIConstants.CardTemplate.DefaultStyle.Stack.HORIZONTAL_ALIGNMENT

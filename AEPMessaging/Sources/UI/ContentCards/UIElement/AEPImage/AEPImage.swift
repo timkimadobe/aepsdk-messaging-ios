@@ -17,7 +17,7 @@
 
 /// The model class representing the image UI element of the ContentCard.
 /// This class handles the initialization of the image from different sources such as URL or bundle.
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 public class AEPImage: ObservableObject, AEPViewModel {
     /// The URL of the image to be displayed.
     var url: URL?

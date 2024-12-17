@@ -14,7 +14,7 @@ import Foundation
 
 /// `AEPStackError` defines the possible error conditions that might be encountered
 /// when performing operations on an `AEPStack`, such as inserting or removing views.
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 enum AEPStackError: Error {
     /// Indicates that a stock operation failed because the specified index was out of bounds.
     case indexOutOfBounds

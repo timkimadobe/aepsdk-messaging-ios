@@ -13,7 +13,7 @@
 import Foundation
 
 /// Enum responsible for building content card templates based on template types.
-@available(iOS 15.0, *)
+@available(iOS 15.0, tvOS 16.0, *)
 enum TemplateBuilder {
     /// Builds and returns a content card template based on the provided schema data.
     ///
