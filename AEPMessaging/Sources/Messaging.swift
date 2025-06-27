@@ -144,10 +144,9 @@ public class Messaging: NSObject, Extension {
                          source: EventSource.wildcard,
                          listener: handleWildcardEvent)
 
-        // register listener for rules consequences with in-app messages
         registerListener(type: EventType.rulesEngine,
                          source: EventSource.responseContent,
-                         listener: handleRulesResponse)
+                         listener: handleRulesConsequence)
 
         // register listener for edge personalization notifications
         registerListener(type: EventType.edge,
@@ -163,11 +162,6 @@ public class Messaging: NSObject, Extension {
         registerListener(type: EventType.system,
                          source: EventSource.debug,
                          listener: handleDebugEvent)
-
-        // register listener for handling event history write events
-        registerListener(type: EventType.messaging,
-                         source: MessagingConstants.Event.Source.EVENT_HISTORY_WRITE,
-                         listener: handleEventHistoryWrite)
 
         // Handler function called for each queued event. If the queued event is a get propositions event, process it
         // otherwise if it is an Edge event to update propositions, process it only if it is completed.
@@ -307,7 +301,6 @@ public class Messaging: NSObject, Extension {
             return
         }
     }
-
     /// Responds to event history write events.
     /// Only current requirement is to remove cached content cards on a disqualify write
     func handleEventHistoryWrite(_ event: Event) {
@@ -316,6 +309,76 @@ public class Messaging: NSObject, Extension {
         }
 
         removePropositionFromQualifiedCards(for: activityId)
+    }
+
+    /// Creates a shared state for the messaging extension with the provided push token.
+    /// - Parameters:
+    ///   - token: the push identifier to be set in the shared state
+    ///   - event: the `Event` that triggered the creation of the shared state
+    private func createMessagingSharedState(token: String?, event: Event) {
+        let state: [String: Any] = token?.isEmpty == false ?
+            [MessagingConstants.SharedState.Messaging.PUSH_IDENTIFIER: token!] :
+            [:]
+
+        runtime.createSharedState(data: state, event: event)
+    }
+
+    /// Handles the reset identities event by clearing the push identifier from persistence and shared state.
+    /// - Parameter event: the `Event` that triggered the reset identities event
+    private func handleResetIdentitiesEvent(_ event: Event) {
+        Log.debug(label: MessagingConstants.LOG_TAG, "Processing reset identities event, clearing push identifier.")
+        // remove the push token from the shared state
+        createMessagingSharedState(token: nil, event: event)
+        // clear the push identifier from persistence
+        messagingProperties.pushIdentifier = nil
+    }
+
+    /// Checks if the push identifier can be synced
+    /// - Parameter event: the generic request identity`event` containing the push identifier
+    /// - Returns: `true` if the push identifier can be synced, `false` otherwise
+    private func shouldSyncPushToken(_ event: Event) -> Bool {
+        // check if the push token sync optimization will be used.
+        // if true, the push token will be synced only if it has changed.
+        // if the value is not present, it will default to true.
+        let configSharedState = getSharedState(extensionName: MessagingConstants.SharedState.Configuration.NAME, event: event)
+        let optimizePushSync = configSharedState?.value?[MessagingConstants.SharedState.Configuration.OPTIMIZE_PUSH_SYNC] as? Bool ?? true
+        let existingPushToken = messagingProperties.pushIdentifier
+        let pushTokensMatch = existingPushToken == event.token
+        var shouldSync: Bool
+
+        if !pushTokensMatch {
+            Log.debug(label: MessagingConstants.LOG_TAG,
+                      "Push token is new or changed. The push token will be synced.")
+            shouldSync = true
+        } else if !optimizePushSync && isPushTokenSyncTimeoutExpired(event.timestamp) {
+            Log.debug(label: MessagingConstants.LOG_TAG,
+                      "Push registration sync optimization is disabled. The push token will be synced.")
+            shouldSync = true
+        } else {
+            let blockedSyncReason = optimizePushSync ? MessagingConstants.OPTIMIZE_PUSH_SYNC_ENABLED : MessagingConstants.OPTIMIZE_PUSH_SYNC_DISABLED_SYNC_WITHIN_TIMEOUT
+            Log.debug(label: MessagingConstants.LOG_TAG, "\(blockedSyncReason). The push token will not be synced.")
+            shouldSync = false
+        }
+
+        if shouldSync {
+            // persist the push token in the messaging named collection
+            messagingProperties.pushIdentifier = event.token
+
+            // store the event timestamp of the last push token sync in-memory
+            lastPushTokenSyncTimestamp = event.timestamp
+        }
+
+        return shouldSync
+    }
+
+    /// Checks if the push token sync timeout has expired
+    /// - Parameter eventTimestamp: the timestamp of the event
+    /// - Returns: `true` if the timeout has expired, `false` otherwise
+    private func isPushTokenSyncTimeoutExpired(_ eventTimestamp: Date) -> Bool {
+        guard let lastPushTokenSyncTimestamp = lastPushTokenSyncTimestamp else {
+            return true
+        }
+        return eventTimestamp.timeIntervalSince(lastPushTokenSyncTimestamp) > MessagingConstants.IGNORE_PUSH_SYNC_TIMEOUT_SECONDS
     }
 
     // MARK: - In-app Messaging methods
@@ -655,20 +718,48 @@ public class Messaging: NSObject, Extension {
                 // pre-fetch the assets for this message if there are any defined
                 rulesEngine.cacheRemoteAssetsFor(allInAppRules)
 
+                let eventHistoryOperationRules = contentCardRulesBySurface.flatMap { $0.value }
+                    .filter { $0.consequences.contains(where: { !$0.isContentCard }) }
+                let allRules = allInAppRules + eventHistoryOperationRules
+
                 // update rules in in-app engine
-                rulesEngine.launchRulesEngine.replaceRules(with: allInAppRules)
+                rulesEngine.launchRulesEngine.replaceRules(with: allRules)
 
             case .feed, .contentCard:
-                Log.trace(label: MessagingConstants.LOG_TAG, "Updating content card definitions for surfaces \(newRules.compactMap { $0.key.uri }).")
+                // split Launch rule by content card type?
+                // put content card rules into engine as per usual
+                // other ones load into inapp rulesEngine
+                    // if it's not merged into inapprulesbysurface though, it will be wiped out by the next inapp fetch
+                var contentCardRules: [Surface : [LaunchRule]] = [:]
+                var eventHistoryOperationRules: [Surface : [LaunchRule]] = [:]
+
+                for (surface, rules) in newRules {
+                    var ccRules   = [LaunchRule]()
+                    var otherRule = [LaunchRule]()
+
+                    for rule in rules {
+                        if rule.consequences.contains(where: { $0.isContentCard }) {
+                            ccRules.append(rule)
+                        } else {
+                            otherRule.append(rule)
+                        }
+                    }
+                    if !ccRules.isEmpty   { contentCardRules[surface]   = ccRules }
+                    if !otherRule.isEmpty { eventHistoryOperationRules[surface] = otherRule }
+                }
+
+                ///#######################################################################
+                Log.trace(label: MessagingConstants.LOG_TAG, "Updating content card definitions for surfaces \(contentCardRules.compactMap { $0.key.uri }).")
 
                 // replace rules for each content card surface we got back
-                contentCardRulesBySurface.merge(newRules) { _, new in new }
+                contentCardRulesBySurface.merge(contentCardRules) { _, new in new }
 
                 // remove any surfaces that were requested but had no in-app content returned
                 for surface in surfacesToRemove {
                     contentCardRulesBySurface.removeValue(forKey: surface)
                 }
 
+                // TODO: apply the filtering logic here to remove non-content card values
                 // update rules in content card rules engine
                 contentCardRulesEngine.launchRulesEngine.replaceRules(with: contentCardRulesBySurface.flatMap { $0.value })
 
@@ -760,14 +851,35 @@ public class Messaging: NSObject, Extension {
         }
     }
 
-    /// Handles Rules Consequence events containing schemas
-    private func handleRulesResponse(_ event: Event) {
-        guard event.isSchemaConsequence, event.data != nil else {
-            Log.trace(label: MessagingConstants.LOG_TAG, "Ignoring rule consequence event. Either consequence is not of type 'schema' or 'eventData' is nil.")
+    /// Handles rules engine consequences:
+    /// - Schema consequences are routed to `handleSchemaConsequence`
+    /// - Content card qualification removal consequences are routed to `removePropositionFromQualifiedCards`
+    private func handleRulesConsequence(_ event: Event) {
+        guard event.data != nil else {
+            Log.trace(label: MessagingConstants.LOG_TAG, "Ignoring rule consequence event. 'eventData' is nil.")
+            return
+        }
+        
+        // Handle schema consequences
+        if event.isSchemaConsequence {
+            handleSchemaConsequence(event)
             return
         }
 
-        handleSchemaConsequence(event)
+        // Handle content card disqualify/unqualify consequences
+        guard event.isQualificationRemovalConsequence,
+              let activityId = event.consequenceMessageId,
+              !activityId.isEmpty
+        else {
+            Log.trace(label: MessagingConstants.LOG_TAG,
+                      "Ignoring rule consequence event. Either the consequence is not of type 'schema', or "
+                      + "required properties for content card qualification removal are missing: "
+                      + "a valid disqualify/unqualify type or a non-empty message ID.")
+
+            return
+        }
+
+        removePropositionFromQualifiedCards(for: activityId)
     }
 
     private func handleSchemaConsequence(_ event: Event) {
