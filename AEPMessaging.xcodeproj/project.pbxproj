@@ -54,6 +54,7 @@
 		1168DE412A8ADE12A1489749 /* Pods_E2EFunctionalTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 36D3F6949A279969C6766FF5 /* Pods_E2EFunctionalTests.framework */; };
 		11809F1839C1AFE69C2A61CA /* Pods_MessagingDemoAppSwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 233D0E8FD8252487C368E8F3 /* Pods_MessagingDemoAppSwiftUI.framework */; };
 		2313E365F83F4D96774FA00E /* Pods_MessagingDemoApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A4674E5E3D4CA595638A62EB /* Pods_MessagingDemoApp.framework */; };
+		23C82FD6C36693352CE0C3C1 /* Pods_MessagingDemoAppObjC.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9BDCBFF342013F2FF0CE1472 /* Pods_MessagingDemoAppObjC.framework */; };
 		2402745C29FC424000884DFE /* TestableMessagingDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2402745B29FC424000884DFE /* TestableMessagingDelegate.swift */; };
 		2402745E29FC424000884DFE /* TestableMessagingDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2402745B29FC424000884DFE /* TestableMessagingDelegate.swift */; };
 		240316B82A83DDD80016B0D9 /* Cache+Messaging.swift in Sources */ = {isa = PBXBuildFile; fileRef = 240316B72A83DDD80016B0D9 /* Cache+Messaging.swift */; };
@@ -197,8 +198,21 @@
 		24CA4BDF2B61974300D16369 /* PropositionInteractionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24CA4BDE2B61974300D16369 /* PropositionInteractionTests.swift */; };
 		24CA4BE12B61977800D16369 /* SurfaceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24CA4BE02B61977800D16369 /* SurfaceTests.swift */; };
 		24FD5F752CEEA50F00AE4567 /* CompletionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24FD5F742CEEA50400AE4567 /* CompletionHandler.swift */; };
-		2B2B7A6E0F7CD6312D28421A /* Pods_FunctionalTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DD29CE4BC879CE75AFEFF0D5 /* Pods_FunctionalTests.framework */; };
-		44DFBD558578CFDCD4A9A476 /* Pods_E2EFunctionalTestApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A44BD44CB3A7DA5EBB972652 /* Pods_E2EFunctionalTestApp.framework */; };
+		25BFDA4643790DC48CDCBACD /* Pods_IntegrationTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E142D59C07A96F99E0B16B40 /* Pods_IntegrationTests.framework */; };
+		4C00DD1F2E396EEE003FA5BA /* LiveActivityOrigin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C0111D62DB30FD900996757 /* LiveActivityOrigin.swift */; };
+		4C00DD202E396F21003FA5BA /* LiveActivityTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C2157F82DC445560055C8C9 /* LiveActivityTypes.swift */; };
+		4C00DD212E396F21003FA5BA /* PersistenceStoreBase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C075D772DDFE8000082B66C /* PersistenceStoreBase.swift */; };
+		4C00DD222E396F21003FA5BA /* PushToStartTokenStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C2157F62DC444FF0055C8C9 /* PushToStartTokenStore.swift */; };
+		4C00DD232E396F21003FA5BA /* ChannelActivityStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C075D6D2DDE74D70082B66C /* ChannelActivityStore.swift */; };
+		4C00DD242E396F21003FA5BA /* UpdateTokenStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C2157F42DC444EA0055C8C9 /* UpdateTokenStore.swift */; };
+		4C00DD262E396F43003FA5BA /* ActivityTaskStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C00DD252E396F43003FA5BA /* ActivityTaskStore.swift */; };
+		4C00DD272E396FAB003FA5BA /* TestElement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C075D732DDE85540082B66C /* TestElement.swift */; };
+		4C00DD282E396FAB003FA5BA /* PersistenceStoreBaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C075D712DDE83D20082B66C /* PersistenceStoreBaseTests.swift */; };
+		4C00DD292E396FEF003FA5BA /* MessagingStateManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C2157F22DC4441F0055C8C9 /* MessagingStateManager.swift */; };
+		4C00DD2C2E397048003FA5BA /* Data+Messaging.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C00DD2A2E397048003FA5BA /* Data+Messaging.swift */; };
+		4C00DD2D2E397048003FA5BA /* LiveActivityAttributes+Messaging.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C00DD2B2E397048003FA5BA /* LiveActivityAttributes+Messaging.swift */; };
+		4C00DD302E39708F003FA5BA /* CountingDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C00DD2E2E39708F003FA5BA /* CountingDataStore.swift */; };
+		4C00DD312E39708F003FA5BA /* TestMapBase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C00DD2F2E39708F003FA5BA /* TestMapBase.swift */; };
 		4C3D44432E286BB100662A3F /* contentCardPropositionContentMissingData.json in Resources */ = {isa = PBXBuildFile; fileRef = 4C3D44402E286BB100662A3F /* contentCardPropositionContentMissingData.json */; };
 		4C3D44442E286BB100662A3F /* contentCardPropositionContentMissingSurfaceMetadata.json in Resources */ = {isa = PBXBuildFile; fileRef = 4C3D44412E286BB100662A3F /* contentCardPropositionContentMissingSurfaceMetadata.json */; };
 		4C3D44452E286BB100662A3F /* contentCardPropositionMultipleCardConsequences.json in Resources */ = {isa = PBXBuildFile; fileRef = 4C3D44422E286BB100662A3F /* contentCardPropositionMultipleCardConsequences.json */; };
@@ -212,11 +226,7 @@
 		4C627F602E1E00D3001634BB /* contentCardPropositionContent.json in Resources */ = {isa = PBXBuildFile; fileRef = 4C627F5E2E1E00D3001634BB /* contentCardPropositionContent.json */; };
 		4CB003F52E30AED6002152B0 /* EventHistoryOperationSchemaDataTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CB003F42E30AED6002152B0 /* EventHistoryOperationSchemaDataTests.swift */; };
 		4CB003F72E30BEEA002152B0 /* ruleWithInvalidConsequenceDetail.json in Resources */ = {isa = PBXBuildFile; fileRef = 4CB003F62E30BEEA002152B0 /* ruleWithInvalidConsequenceDetail.json */; };
-		56B08B522365B6DC2B556B40 /* Pods_UnitTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D685E0AE5C614B4788DE869A /* Pods_UnitTests.framework */; };
-		75B4333CC0B4F5BFAC707055 /* Pods_MessagingDemoAppObjC.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 28E46BC7A8F3939CF2DDDC8F /* Pods_MessagingDemoAppObjC.framework */; };
-		899E1724E9B5AD078B0710E5 /* Pods_IntegrationTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CA09063EA0248339C5B2C535 /* Pods_IntegrationTests.framework */; };
-		8C4723D49BD3F1EB4060FEAE /* Pods_FunctionalTestApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DB9F1A791A757B3C68D23B9D /* Pods_FunctionalTestApp.framework */; };
-		8DEEA93D16C40CA285E20AD5 /* Pods_MessagingDemoAppSwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 91A11E37A49E14EB847FB2DF /* Pods_MessagingDemoAppSwiftUI.framework */; };
+		7420FF604CCD348BD43041D7 /* Pods_E2EFunctionalTestApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 50E84F1F3337A364B5126AA7 /* Pods_E2EFunctionalTestApp.framework */; };
 		92315508261E444A004AE7D3 /* AEPMessaging.h in Headers */ = {isa = PBXBuildFile; fileRef = 92315435261E3B36004AE7D3 /* AEPMessaging.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		9249A4E2252292AB009193AB /* AEPMessaging.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 925DF4A525227C4700A5DE31 /* AEPMessaging.framework */; };
 		9249A4E3252292AB009193AB /* AEPMessaging.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 925DF4A525227C4700A5DE31 /* AEPMessaging.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
@@ -234,7 +244,7 @@
 		92FC594526372E34005BAE02 /* MockNotificationResponseCoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92FC594426372E34005BAE02 /* MockNotificationResponseCoder.swift */; };
 		92FC594626372E34005BAE02 /* MockNotificationResponseCoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92FC594426372E34005BAE02 /* MockNotificationResponseCoder.swift */; };
 		A583FC9173E905F9E5DF6D0F /* Pods_UnitTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B86A865B6338E5FAFD760F08 /* Pods_UnitTests.framework */; };
-		B42C4B4F21284FB6EDC07676 /* Pods_IntegrationTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7872C9FF7BE2CF1D18017C01 /* Pods_IntegrationTests.framework */; };
+		B42C4B4F21284FB6EDC07676 /* (null) in Frameworks */ = {isa = PBXBuildFile; };
 		B6165DA629A67ADA0031B84D /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6165DA529A67ADA0031B84D /* NotificationService.swift */; };
 		B6165DAA29A67ADA0031B84D /* NotificationService.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B6165DA329A67AD90031B84D /* NotificationService.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		B61BD8AA2DA4656A007FE12E /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B61BD8A92DA4656A007FE12E /* WidgetKit.framework */; };
@@ -351,6 +361,7 @@
 		B6F7CCC72CCA1D7C00C35C64 /* MultipleCards.json in Resources */ = {isa = PBXBuildFile; fileRef = B6F7CC172CC2EFE400C35C64 /* MultipleCards.json */; };
 		CB4DB3613E8FD4B78B164916 /* Pods_FunctionalTestApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1331B50C344AD02FE0C9E2BF /* Pods_FunctionalTestApp.framework */; };
 		D70A920A4E9FB7E4D9071C40 /* Pods_AEPMessaging.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B7B411B1F9538EB09000C67E /* Pods_AEPMessaging.framework */; };
+		F40C0A2C07438B337750B949 /* Pods_FunctionalTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3D55E83254139642A1CAA76E /* Pods_FunctionalTests.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -594,6 +605,7 @@
 		09F5D93F2B5CF35F00117437 /* PropositionInteraction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PropositionInteraction.swift; sourceTree = "<group>"; };
 		0A20A058AD70A9C7E3085CFC /* Pods-MessagingDemoApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MessagingDemoApp.release.xcconfig"; path = "Target Support Files/Pods-MessagingDemoApp/Pods-MessagingDemoApp.release.xcconfig"; sourceTree = "<group>"; };
 		1331B50C344AD02FE0C9E2BF /* Pods_FunctionalTestApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FunctionalTestApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A824308C918941DF20FFF30 /* Pods-E2EFunctionalTestApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-E2EFunctionalTestApp.debug.xcconfig"; path = "Target Support Files/Pods-E2EFunctionalTestApp/Pods-E2EFunctionalTestApp.debug.xcconfig"; sourceTree = "<group>"; };
 		1F4E259E7D8AA8C9CC161945 /* Pods-UnitTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-UnitTests.debug.xcconfig"; path = "Target Support Files/Pods-UnitTests/Pods-UnitTests.debug.xcconfig"; sourceTree = "<group>"; };
 		20F6C93A259B55959EF4EA0C /* Pods-E2EFunctionalTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-E2EFunctionalTests.release.xcconfig"; path = "Target Support Files/Pods-E2EFunctionalTests/Pods-E2EFunctionalTests.release.xcconfig"; sourceTree = "<group>"; };
 		233D0E8FD8252487C368E8F3 /* Pods_MessagingDemoAppSwiftUI.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_MessagingDemoAppSwiftUI.framework; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -735,6 +747,11 @@
 		36D3F6949A279969C6766FF5 /* Pods_E2EFunctionalTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_E2EFunctionalTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		3D55E83254139642A1CAA76E /* Pods_FunctionalTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FunctionalTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		43204BBDCB8D5720A0D56E52 /* Pods-IntegrationTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-IntegrationTests.release.xcconfig"; path = "Target Support Files/Pods-IntegrationTests/Pods-IntegrationTests.release.xcconfig"; sourceTree = "<group>"; };
+		4C00DD252E396F43003FA5BA /* ActivityTaskStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityTaskStore.swift; sourceTree = "<group>"; };
+		4C00DD2A2E397048003FA5BA /* Data+Messaging.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Data+Messaging.swift"; sourceTree = "<group>"; };
+		4C00DD2B2E397048003FA5BA /* LiveActivityAttributes+Messaging.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LiveActivityAttributes+Messaging.swift"; sourceTree = "<group>"; };
+		4C00DD2E2E39708F003FA5BA /* CountingDataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountingDataStore.swift; sourceTree = "<group>"; };
+		4C00DD2F2E39708F003FA5BA /* TestMapBase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestMapBase.swift; sourceTree = "<group>"; };
 		4C0111D62DB30FD900996757 /* LiveActivityOrigin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityOrigin.swift; sourceTree = "<group>"; };
 		4C075D6D2DDE74D70082B66C /* ChannelActivityStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelActivityStore.swift; sourceTree = "<group>"; };
 		4C075D712DDE83D20082B66C /* PersistenceStoreBaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceStoreBaseTests.swift; sourceTree = "<group>"; };
@@ -756,13 +773,11 @@
 		4C627F5A2E1DFE9C001634BB /* feedPropositionContentMissingData.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = feedPropositionContentMissingData.json; sourceTree = "<group>"; };
 		4C627F5D2E1E00D3001634BB /* contentCardProposition.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = contentCardProposition.json; sourceTree = "<group>"; };
 		4C627F5E2E1E00D3001634BB /* contentCardPropositionContent.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = contentCardPropositionContent.json; sourceTree = "<group>"; };
+		4CABD26A309D80F87A46AEC6 /* Pods-MessagingDemoAppSwiftUI.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MessagingDemoAppSwiftUI.release.xcconfig"; path = "Target Support Files/Pods-MessagingDemoAppSwiftUI/Pods-MessagingDemoAppSwiftUI.release.xcconfig"; sourceTree = "<group>"; };
 		4CB003F42E30AED6002152B0 /* EventHistoryOperationSchemaDataTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventHistoryOperationSchemaDataTests.swift; sourceTree = "<group>"; };
 		4CB003F62E30BEEA002152B0 /* ruleWithInvalidConsequenceDetail.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ruleWithInvalidConsequenceDetail.json; sourceTree = "<group>"; };
-		4DBE357820DAAEE02A221D75 /* Pods-E2EFunctionalTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-E2EFunctionalTests.debug.xcconfig"; path = "Target Support Files/Pods-E2EFunctionalTests/Pods-E2EFunctionalTests.debug.xcconfig"; sourceTree = "<group>"; };
-		53FA287A1BFC0714D83A6419 /* Pods-UnitTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-UnitTests.debug.xcconfig"; path = "Target Support Files/Pods-UnitTests/Pods-UnitTests.debug.xcconfig"; sourceTree = "<group>"; };
-		69F23BE01498B5A36EEE4CDC /* Pods_MessagingDemoApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_MessagingDemoApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		7BB455BF61D9D261AC490547 /* Pods-MessagingDemoAppSwiftUI.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MessagingDemoAppSwiftUI.debug.xcconfig"; path = "Target Support Files/Pods-MessagingDemoAppSwiftUI/Pods-MessagingDemoAppSwiftUI.debug.xcconfig"; sourceTree = "<group>"; };
-		91A11E37A49E14EB847FB2DF /* Pods_MessagingDemoAppSwiftUI.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_MessagingDemoAppSwiftUI.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		50E84F1F3337A364B5126AA7 /* Pods_E2EFunctionalTestApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_E2EFunctionalTestApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		60B20D9F159992C4ABCF72F5 /* Pods-FunctionalTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FunctionalTests.release.xcconfig"; path = "Target Support Files/Pods-FunctionalTests/Pods-FunctionalTests.release.xcconfig"; sourceTree = "<group>"; };
 		92085982251BEB7100B9C65A /* MessagingDemoApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MessagingDemoApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		92315434261E3B36004AE7D3 /* Messaging+PublicAPI.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "Messaging+PublicAPI.swift"; sourceTree = "<group>"; };
 		92315435261E3B36004AE7D3 /* AEPMessaging.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AEPMessaging.h; sourceTree = "<group>"; };
@@ -793,6 +808,7 @@
 		92FC587C2636840C005BAE02 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		92FC594426372E34005BAE02 /* MockNotificationResponseCoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockNotificationResponseCoder.swift; sourceTree = "<group>"; };
 		9BDCBFF342013F2FF0CE1472 /* Pods_MessagingDemoAppObjC.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_MessagingDemoAppObjC.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2F85182A84878F206DE6C24 /* Pods-MessagingDemoAppObjC.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MessagingDemoAppObjC.release.xcconfig"; path = "Target Support Files/Pods-MessagingDemoAppObjC/Pods-MessagingDemoAppObjC.release.xcconfig"; sourceTree = "<group>"; };
 		A4674E5E3D4CA595638A62EB /* Pods_MessagingDemoApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_MessagingDemoApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		B6165DA329A67AD90031B84D /* NotificationService.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = NotificationService.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		B6165DA529A67ADA0031B84D /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
@@ -914,7 +930,10 @@
 		C7465CB5D942426740F36F97 /* Pods-MessagingDemoAppSwiftUI.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MessagingDemoAppSwiftUI.debug.xcconfig"; path = "Target Support Files/Pods-MessagingDemoAppSwiftUI/Pods-MessagingDemoAppSwiftUI.debug.xcconfig"; sourceTree = "<group>"; };
 		D5773DB866CADAB59B3043AE /* Pods-FunctionalTestApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FunctionalTestApp.release.xcconfig"; path = "Target Support Files/Pods-FunctionalTestApp/Pods-FunctionalTestApp.release.xcconfig"; sourceTree = "<group>"; };
 		DA6922BC75669B1A110C84A1 /* Pods-AEPMessaging.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AEPMessaging.debug.xcconfig"; path = "Target Support Files/Pods-AEPMessaging/Pods-AEPMessaging.debug.xcconfig"; sourceTree = "<group>"; };
+		E142D59C07A96F99E0B16B40 /* Pods_IntegrationTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_IntegrationTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		E6D75F91B3869398A987E828 /* Pods-MessagingDemoApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MessagingDemoApp.debug.xcconfig"; path = "Target Support Files/Pods-MessagingDemoApp/Pods-MessagingDemoApp.debug.xcconfig"; sourceTree = "<group>"; };
 		E7A2B17D34C47FB6CA55B1E9 /* Pods-MessagingDemoAppObjC.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MessagingDemoAppObjC.debug.xcconfig"; path = "Target Support Files/Pods-MessagingDemoAppObjC/Pods-MessagingDemoAppObjC.debug.xcconfig"; sourceTree = "<group>"; };
+		E88F75514F781640AD3C1EE3 /* Pods-UnitTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-UnitTests.release.xcconfig"; path = "Target Support Files/Pods-UnitTests/Pods-UnitTests.release.xcconfig"; sourceTree = "<group>"; };
 		EF179C2F973B478E3EA6F0EB /* Pods-E2EFunctionalTestApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-E2EFunctionalTestApp.release.xcconfig"; path = "Target Support Files/Pods-E2EFunctionalTestApp/Pods-E2EFunctionalTestApp.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -933,7 +952,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				2414ED982899BAC50036D505 /* AEPMessaging.framework in Frameworks */,
-				8306057F6EE4683383660BD8 /* Pods_MessagingDemoAppObjC.framework in Frameworks */,
+				23C82FD6C36693352CE0C3C1 /* Pods_MessagingDemoAppObjC.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -960,7 +979,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				24B071BA29072EBF00F4B18A /* AEPMessaging.framework in Frameworks */,
-				846794A21245172CEE3FF1CA /* Pods_E2EFunctionalTestApp.framework in Frameworks */,
+				7420FF604CCD348BD43041D7 /* Pods_E2EFunctionalTestApp.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -995,7 +1014,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				92FC587D2636840C005BAE02 /* AEPMessaging.framework in Frameworks */,
-				6C2343E8785E6B47C8D961F7 /* Pods_FunctionalTests.framework in Frameworks */,
+				F40C0A2C07438B337750B949 /* Pods_FunctionalTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1035,7 +1054,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				B6F7CCA82CCA165B00C35C64 /* AEPMessaging.framework in Frameworks */,
-				B42C4B4F21284FB6EDC07676 /* Pods_IntegrationTests.framework in Frameworks */,
+				B42C4B4F21284FB6EDC07676 /* (null) in Frameworks */,
+				25BFDA4643790DC48CDCBACD /* Pods_IntegrationTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1082,11 +1102,11 @@
 			children = (
 				246EF0612C013D4A002A9B22 /* ContentCardSchemaData.swift */,
 				24569A8E2AE2CD6E00FC356F /* ContentType.swift */,
+				4C3D44462E28842300662A3F /* EventHistoryOperationSchemaData.swift */,
 				242920F02AD061F3000DB2CD /* FeedItemSchemaData.swift */,
 				242920F42AD06215000DB2CD /* HtmlContentSchemaData.swift */,
 				242920EE2AD05AFA000DB2CD /* InAppSchemaData.swift */,
 				242920F22AD06207000DB2CD /* JsonContentSchemaData.swift */,
-				4C3D44462E28842300662A3F /* EventHistoryOperationSchemaData.swift */,
 				242920F72AD06791000DB2CD /* RulesetSchemaData.swift */,
 				242920EC2ACF7760000DB2CD /* SchemaType.swift */,
 			);
@@ -1190,24 +1210,24 @@
 			children = (
 				DA6922BC75669B1A110C84A1 /* Pods-AEPMessaging.debug.xcconfig */,
 				2B84E8FD674BD07F86C712FD /* Pods-AEPMessaging.release.xcconfig */,
-				71895CC75A7A5B934C60718F /* Pods-E2EFunctionalTestApp.debug.xcconfig */,
 				EF179C2F973B478E3EA6F0EB /* Pods-E2EFunctionalTestApp.release.xcconfig */,
 				044515A93A2F747EBB972990 /* Pods-E2EFunctionalTests.debug.xcconfig */,
 				20F6C93A259B55959EF4EA0C /* Pods-E2EFunctionalTests.release.xcconfig */,
 				29328F7F748796787B53604C /* Pods-FunctionalTestApp.debug.xcconfig */,
 				D5773DB866CADAB59B3043AE /* Pods-FunctionalTestApp.release.xcconfig */,
 				28D6E4E97B560158744075F9 /* Pods-FunctionalTests.debug.xcconfig */,
-				7F70E88849D525557B4248E5 /* Pods-FunctionalTests.release.xcconfig */,
 				BF90DF53585960AE051234A9 /* Pods-IntegrationTests.debug.xcconfig */,
 				43204BBDCB8D5720A0D56E52 /* Pods-IntegrationTests.release.xcconfig */,
-				6346827F4BC239DF7DDFD044 /* Pods-MessagingDemoApp.debug.xcconfig */,
 				0A20A058AD70A9C7E3085CFC /* Pods-MessagingDemoApp.release.xcconfig */,
 				E7A2B17D34C47FB6CA55B1E9 /* Pods-MessagingDemoAppObjC.debug.xcconfig */,
-				815925477A42C1BB986AD2BA /* Pods-MessagingDemoAppObjC.release.xcconfig */,
 				C7465CB5D942426740F36F97 /* Pods-MessagingDemoAppSwiftUI.debug.xcconfig */,
-				8D7745B1452107BAE150E518 /* Pods-MessagingDemoAppSwiftUI.release.xcconfig */,
 				1F4E259E7D8AA8C9CC161945 /* Pods-UnitTests.debug.xcconfig */,
-				6912F64FC8C8BFAF5ACD8EF0 /* Pods-UnitTests.release.xcconfig */,
+				1A824308C918941DF20FFF30 /* Pods-E2EFunctionalTestApp.debug.xcconfig */,
+				60B20D9F159992C4ABCF72F5 /* Pods-FunctionalTests.release.xcconfig */,
+				E6D75F91B3869398A987E828 /* Pods-MessagingDemoApp.debug.xcconfig */,
+				A2F85182A84878F206DE6C24 /* Pods-MessagingDemoAppObjC.release.xcconfig */,
+				4CABD26A309D80F87A46AEC6 /* Pods-MessagingDemoAppSwiftUI.release.xcconfig */,
+				E88F75514F781640AD3C1EE3 /* Pods-UnitTests.release.xcconfig */,
 			);
 			path = Pods;
 			sourceTree = "<group>";
@@ -1215,10 +1235,10 @@
 		4C075D762DDE8A110082B66C /* Persistence */ = {
 			isa = PBXGroup;
 			children = (
+				4C075D6D2DDE74D70082B66C /* ChannelActivityStore.swift */,
 				4C2157F82DC445560055C8C9 /* LiveActivityTypes.swift */,
 				4C075D772DDFE8000082B66C /* PersistenceStoreBase.swift */,
 				4C2157F62DC444FF0055C8C9 /* PushToStartTokenStore.swift */,
-				4C075D6D2DDE74D70082B66C /* ChannelActivityStore.swift */,
 				4C2157F42DC444EA0055C8C9 /* UpdateTokenStore.swift */,
 			);
 			path = Persistence;
@@ -1235,9 +1255,9 @@
 		4CE3F80D2DD6AD0400812544 /* LiveActivity */ = {
 			isa = PBXGroup;
 			children = (
-				4CE3F8142DD6AE0600812544 /* CountingDataStore.swift */,
+				4C00DD2E2E39708F003FA5BA /* CountingDataStore.swift */,
 				4C075D732DDE85540082B66C /* TestElement.swift */,
-				4CE3F80E2DD6AD2200812544 /* TestMapBase.swift */,
+				4C00DD2F2E39708F003FA5BA /* TestMapBase.swift */,
 			);
 			path = LiveActivity;
 			sourceTree = "<group>";
@@ -1312,8 +1332,8 @@
 				09B071ED2A651CB200F259C1 /* PropositionItem.swift */,
 				243B1AFB28AD7FCE0074327E /* PropositionPayload.swift */,
 				09B071E52A64D3D900F259C1 /* Surface.swift */,
-				92315435261E3B36004AE7D3 /* AEPMessaging.h */,
 				92315438261E3B36004AE7D3 /* Info.plist */,
+				92315435261E3B36004AE7D3 /* AEPMessaging.h */,
 			);
 			path = Sources;
 			sourceTree = "<group>";
@@ -1335,31 +1355,31 @@
 			isa = PBXGroup;
 			children = (
 				4CE3F7FD2DCD689500812544 /* LiveActivity */,
-				B6F7CBEB2CC2EA8500C35C64 /* UITests */,
 				24CA4BBF2B6178B700D16369 /* schemas */,
+				B6F7CBEB2CC2EA8500C35C64 /* UITests */,
 				24CA4BCE2B617AA900D16369 /* Array+MessagingTests.swift */,
 				24CA4BD02B617AC800D16369 /* Bundle+MessagingTests.swift */,
 				24CA4BD22B617AED00D16369 /* Cache+MessagingTests.swift */,
 				244F19042D0106BA009F0209 /* CompletionHandlerTests.swift */,
-				246EF0652C06803B002A9B22 /* ContentCardTests.swift */,
 				24CA4BD42B6195A500D16369 /* ContentCardRulesEngineTests.swift */,
+				246EF0652C06803B002A9B22 /* ContentCardTests.swift */,
 				243EA6C82733258600195945 /* Dictionary+MessagingTests.swift */,
 				245059622673DBFD00CC7CA0 /* Event+MessagingTests.swift */,
-				242920E22AC4D060000DB2CD /* FeedTests.swift */,
 				244FEA4529B6A5D30058FA1C /* FeedItemTests.swift */,
+				242920E22AC4D060000DB2CD /* FeedTests.swift */,
 				243EA6CA273325A000195945 /* FullscreenMessage+MessageTests.swift */,
-				243EA6CC273325B700195945 /* MessageTests.swift */,
 				243EA6CE273325CC00195945 /* Message+FullscreenMessageDelegateTests.swift */,
-				245059642673DBFD00CC7CA0 /* MessagingTests.swift */,
+				243EA6CC273325B700195945 /* MessageTests.swift */,
 				243EA6D12733260000195945 /* Messaging+EdgeEventsTests.swift */,
 				245059632673DBFD00CC7CA0 /* Messaging+PublicApiTest.swift */,
 				242920E82AC4EE2D000DB2CD /* Messaging+StateTests.swift */,
 				243EA6D32733261E00195945 /* MessagingEdgeEventTypeTests.swift */,
 				24CA4BD82B6196DF00D16369 /* MessagingMigratorTests.swift */,
 				4C55DB8E2E2F41C400379AF4 /* MessagingProcessCompletedEventTests.swift */,
-				4C55DB902E303BDE00379AF4 /* MessagingTestConstants.swift */,
-				2450596B2673DBFE00CC7CA0 /* MessagingRulesEngineTests.swift */,
 				2469A5E6274C0FA900E56457 /* MessagingRulesEngine+CachingTests.swift */,
+				2450596B2673DBFE00CC7CA0 /* MessagingRulesEngineTests.swift */,
+				4C55DB902E303BDE00379AF4 /* MessagingTestConstants.swift */,
+				245059642673DBFD00CC7CA0 /* MessagingTests.swift */,
 				240FC42F2AAFB08E00AFEEEB /* ParsedPropositionsTests.swift */,
 				248BD9C928BD56A200C49B94 /* PropositionInfoTests.swift */,
 				24CA4BDE2B61974300D16369 /* PropositionInteractionTests.swift */,
@@ -1449,15 +1469,15 @@
 				B61BD8A92DA4656A007FE12E /* WidgetKit.framework */,
 				B61BD8AB2DA4656A007FE12E /* SwiftUI.framework */,
 				B7B411B1F9538EB09000C67E /* Pods_AEPMessaging.framework */,
-				8B18970846882D9DC0CD1C50 /* Pods_E2EFunctionalTestApp.framework */,
 				36D3F6949A279969C6766FF5 /* Pods_E2EFunctionalTests.framework */,
 				1331B50C344AD02FE0C9E2BF /* Pods_FunctionalTestApp.framework */,
 				3D55E83254139642A1CAA76E /* Pods_FunctionalTests.framework */,
-				7872C9FF7BE2CF1D18017C01 /* Pods_IntegrationTests.framework */,
 				A4674E5E3D4CA595638A62EB /* Pods_MessagingDemoApp.framework */,
 				9BDCBFF342013F2FF0CE1472 /* Pods_MessagingDemoAppObjC.framework */,
 				233D0E8FD8252487C368E8F3 /* Pods_MessagingDemoAppSwiftUI.framework */,
 				B86A865B6338E5FAFD760F08 /* Pods_UnitTests.framework */,
+				50E84F1F3337A364B5126AA7 /* Pods_E2EFunctionalTestApp.framework */,
+				E142D59C07A96F99E0B16B40 /* Pods_IntegrationTests.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -1467,10 +1487,10 @@
 			children = (
 				2469A6032759999E00E56457 /* FunctionalTestApp */,
 				24EE301D28FF61F0005E417C /* InAppMessagingEventTests.swift */,
+				B6F795E12DD30238004478B4 /* LiveActivityTests.swift */,
 				92863A012637706F000AFA53 /* MessagingFunctionalTests.swift */,
 				B631AE152A61336800E8B82E /* MessagingNotificationTrackingTests.swift */,
 				92FC587A2636840C005BAE02 /* MessagingPublicAPITests.swift */,
-				B6F795E12DD30238004478B4 /* LiveActivityTests.swift */,
 				92FC587C2636840C005BAE02 /* Info.plist */,
 			);
 			path = FunctionalTests;
@@ -1569,9 +1589,9 @@
 			children = (
 				B61BDAE12DA5EA43007FE12E /* AEPMessagingLiveActivity.h */,
 				B61BDAE22DA5EA43007FE12E /* Info.plist */,
-				B6471C7A2E00B0CB0013F127 /* LiveActivityDebuggable.swift */,
 				B61BDAE32DA5EA43007FE12E /* LiveActivityAttributes.swift */,
 				B61BDAE42DA5EA43007FE12E /* LiveActivityData.swift */,
+				B6471C7A2E00B0CB0013F127 /* LiveActivityDebuggable.swift */,
 				4C0111D62DB30FD900996757 /* LiveActivityOrigin.swift */,
 			);
 			path = Sources;
@@ -1589,7 +1609,7 @@
 			isa = PBXGroup;
 			children = (
 				4C075D762DDE8A110082B66C /* Persistence */,
-				4C9BE8D72DAF5A6900EF41A3 /* ActivityTaskStore.swift */,
+				4C00DD252E396F43003FA5BA /* ActivityTaskStore.swift */,
 				B6471C7C2E01447E0013F127 /* LiveActivityDebugSchemaBuilder.swift */,
 				B64256B82D93B07C00EDCAC5 /* Messaging+LiveActivityPublicAPI.swift */,
 			);
@@ -1800,10 +1820,10 @@
 				09B071F52A7318CB00F259C1 /* Array+Messaging.swift */,
 				09B071E72A64D80E00F259C1 /* Bundle+Messaging.swift */,
 				240316B72A83DDD80016B0D9 /* Cache+Messaging.swift */,
-				4C9BE8D32DAF59E500EF41A3 /* Data+Messaging.swift */,
+				4C00DD2A2E397048003FA5BA /* Data+Messaging.swift */,
 				244E955A267BB253001DC957 /* Dictionary+Messaging.swift */,
 				923155762620FC53004AE7D3 /* Event+Messaging.swift */,
-				4C9BE8D52DAF5A4000EF41A3 /* LiveActivityAttributes+Messaging.swift */,
+				4C00DD2B2E397048003FA5BA /* LiveActivityAttributes+Messaging.swift */,
 				090290C829DD11EA00388226 /* RuleConsequence+Messaging.swift */,
 				240F71FA26868F7100846587 /* SharedStateResult+Messaging.swift */,
 				244E9554267BB018001DC957 /* String+JSON.swift */,
@@ -2905,9 +2925,6 @@
 				24552E69291F08CF000744AD /* Environment.swift in Sources */,
 				246EFA272797441600C76A6B /* TestableMessagingMobileParameters.swift in Sources */,
 				246EFA1027973E7400C76A6B /* E2EFunctionalTests.swift in Sources */,
-				4CE3F8102DD6AD2200812544 /* TestMapBase.swift in Sources */,
-				4CE3F8162DD6AE0600812544 /* CountingDataStore.swift in Sources */,
-				4C075D752DDE85540082B66C /* TestElement.swift in Sources */,
 				246EFA19279743EB00C76A6B /* ConfigurationLoader.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -2936,6 +2953,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4C00DD292E396FEF003FA5BA /* MessagingStateManager.swift in Sources */,
+				4C00DD202E396F21003FA5BA /* LiveActivityTypes.swift in Sources */,
+				4C00DD212E396F21003FA5BA /* PersistenceStoreBase.swift in Sources */,
+				4C00DD222E396F21003FA5BA /* PushToStartTokenStore.swift in Sources */,
+				4C00DD232E396F21003FA5BA /* ChannelActivityStore.swift in Sources */,
+				4C00DD242E396F21003FA5BA /* UpdateTokenStore.swift in Sources */,
 				244E9555267BB018001DC957 /* String+JSON.swift in Sources */,
 				242920F12AD061F3000DB2CD /* FeedItemSchemaData.swift in Sources */,
 				09B071E62A64D3D900F259C1 /* Surface.swift in Sources */,
@@ -2943,16 +2966,13 @@
 				240FC42E2AA920D400AFEEEB /* ParsedPropositions.swift in Sources */,
 				246EF0602BFFC6B5002A9B22 /* PropositionHistory.swift in Sources */,
 				245059982673F94D00CC7CA0 /* MessagingConstants.swift in Sources */,
-				4C2157F32DC4441F0055C8C9 /* MessagingStateManager.swift in Sources */,
 				09B071EE2A651CB200F259C1 /* PropositionItem.swift in Sources */,
 				246FD07226B9F86F00FD130B /* FullscreenMessage+Message.swift in Sources */,
-				4C2157F72DC444FF0055C8C9 /* PushToStartTokenStore.swift in Sources */,
 				242920ED2ACF7760000DB2CD /* SchemaType.swift in Sources */,
 				09B071EC2A651C7800F259C1 /* Proposition.swift in Sources */,
 				243B1AFC28AD7FCE0074327E /* PropositionPayload.swift in Sources */,
 				24569A8F2AE2CD6E00FC356F /* ContentType.swift in Sources */,
 				243B1AFE28AEB1E60074327E /* PropositionInfo.swift in Sources */,
-				4C2157F92DC445560055C8C9 /* LiveActivityTypes.swift in Sources */,
 				240F71FB26868F7100846587 /* SharedStateResult+Messaging.swift in Sources */,
 				2469A5E3274863F600E56457 /* MessagingRulesEngine+Caching.swift in Sources */,
 				242920F32AD06207000DB2CD /* JsonContentSchemaData.swift in Sources */,
@@ -2960,8 +2980,6 @@
 				090290C529DCED0B00388226 /* ContentCardRulesEngine.swift in Sources */,
 				242920F52AD06215000DB2CD /* HtmlContentSchemaData.swift in Sources */,
 				244FEA4429B6A1060058FA1C /* FeedItem.swift in Sources */,
-				4C9BE8D42DAF59E500EF41A3 /* Data+Messaging.swift in Sources */,
-				4C075D6E2DDE74D70082B66C /* ChannelActivityStore.swift in Sources */,
 				B6F7CBC92CC2089A00C35C64 /* DismissButtonStyle.swift in Sources */,
 				B6F7CBCA2CC2089A00C35C64 /* AEPImage.swift in Sources */,
 				B6F7CBCB2CC2089A00C35C64 /* AEPVStackView.swift in Sources */,
@@ -2972,11 +2990,11 @@
 				B6F7CBCF2CC2089A00C35C64 /* ContentCardUIEventListening.swift in Sources */,
 				B6F7CBD02CC2089A00C35C64 /* ContentCardUI+EventHandler.swift in Sources */,
 				B6F7CBD12CC2089A00C35C64 /* SmallImageTemplate.swift in Sources */,
-				4C9BE8D82DAF5A6900EF41A3 /* ActivityTaskStore.swift in Sources */,
 				B6F7CBD22CC2089A00C35C64 /* AEPTextView.swift in Sources */,
 				B6F7CBD32CC2089A00C35C64 /* View+CustomModifiers.swift in Sources */,
-				4C9BE8D62DAF5A4000EF41A3 /* LiveActivityAttributes+Messaging.swift in Sources */,
 				B6F7CBD42CC2089A00C35C64 /* AEPHStack.swift in Sources */,
+				4C00DD2C2E397048003FA5BA /* Data+Messaging.swift in Sources */,
+				4C00DD2D2E397048003FA5BA /* LiveActivityAttributes+Messaging.swift in Sources */,
 				B6F7CBD52CC2089A00C35C64 /* AEPDismissButtonView.swift in Sources */,
 				B6F7CBD62CC2089A00C35C64 /* ContentCardUI.swift in Sources */,
 				B6F7CBD72CC2089A00C35C64 /* AEPButtonView.swift in Sources */,
@@ -3003,7 +3021,6 @@
 				B6F7CBE92CC2089A00C35C64 /* AEPStack.swift in Sources */,
 				B6F7CBEA2CC2089A00C35C64 /* TemplateEventHandler.swift in Sources */,
 				244E954B267BAEBE001DC957 /* Messaging+EdgeEvents.swift in Sources */,
-				4C2157F52DC444EA0055C8C9 /* UpdateTokenStore.swift in Sources */,
 				09B071F62A7318CB00F259C1 /* Array+Messaging.swift in Sources */,
 				244FEA4829B8E2950058FA1C /* Feed.swift in Sources */,
 				24FD5F752CEEA50F00AE4567 /* CompletionHandler.swift in Sources */,
@@ -3011,7 +3028,6 @@
 				240316B82A83DDD80016B0D9 /* Cache+Messaging.swift in Sources */,
 				245059522671283F00CC7CA0 /* MessagingRulesEngine.swift in Sources */,
 				244C2BD826B36480008F086A /* MessagingEdgeEventType.swift in Sources */,
-				4C075D782DDFE8000082B66C /* PersistenceStoreBase.swift in Sources */,
 				2450599D2673FABF00CC7CA0 /* Messaging+PublicAPI.swift in Sources */,
 				09B071E82A64D80E00F259C1 /* Bundle+Messaging.swift in Sources */,
 				245059A72673FAC700CC7CA0 /* Event+Messaging.swift in Sources */,
@@ -3027,6 +3043,7 @@
 				241B2DD42821C80C00E4FF67 /* URL+QueryParams.swift in Sources */,
 				245059A22673FAC200CC7CA0 /* Messaging.swift in Sources */,
 				B69573C82CD4447F0027E376 /* AEPBundleImageView.swift in Sources */,
+				4C00DD262E396F43003FA5BA /* ActivityTaskStore.swift in Sources */,
 				B6389A492A9B32D400B72FB4 /* PushTrackingStatus.swift in Sources */,
 				09F5D9402B5CF35F00117437 /* PropositionInteraction.swift in Sources */,
 			);
@@ -3036,6 +3053,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4C00DD272E396FAB003FA5BA /* TestElement.swift in Sources */,
+				4C00DD282E396FAB003FA5BA /* PersistenceStoreBaseTests.swift in Sources */,
 				24CA4BCD2B617A8100D16369 /* SchemaTypeTests.swift in Sources */,
 				243EA6D82733265400195945 /* String+JSONTests.swift in Sources */,
 				090290CB29DE3F8200388226 /* MockContentCardRulesEngine.swift in Sources */,
@@ -3059,7 +3078,6 @@
 				B6E63D042A9EC71C007BB586 /* PushTrackingStatusTests.swift in Sources */,
 				243EA6C92733258600195945 /* Dictionary+MessagingTests.swift in Sources */,
 				2450596F2673DBFE00CC7CA0 /* Event+MessagingTests.swift in Sources */,
-				4CE3F80F2DD6AD2200812544 /* TestMapBase.swift in Sources */,
 				243EA6DA2739D47500195945 /* MockMessaging.swift in Sources */,
 				240436CE2C76685C008CCD6D /* MockProposition.swift in Sources */,
 				243EA6D42733261E00195945 /* MessagingEdgeEventTypeTests.swift in Sources */,
@@ -3071,7 +3089,6 @@
 				2469A5EB274D49B100E56457 /* JSONFileLoader.swift in Sources */,
 				24CA4BDB2B61971000D16369 /* PropositionTests.swift in Sources */,
 				24CA4BDF2B61974300D16369 /* PropositionInteractionTests.swift in Sources */,
-				4CE3F8152DD6AE0600812544 /* CountingDataStore.swift in Sources */,
 				24CA4BC92B617A3F00D16369 /* JsonContentSchemaDataTests.swift in Sources */,
 				24CA4BDD2B61972500D16369 /* PropositionItemTests.swift in Sources */,
 				245059762673DBFE00CC7CA0 /* MessagingRulesEngineTests.swift in Sources */,
@@ -3095,19 +3112,19 @@
 				B6F7CC0F2CC2ED4100C35C64 /* MockTemplate.swift in Sources */,
 				B6F7CBFB2CC2EAF500C35C64 /* TemplateBuilderTests.swift in Sources */,
 				B6F7CBFC2CC2EAF500C35C64 /* ContentCardSchemaData+TemplateContentTests.swift in Sources */,
+				4C00DD302E39708F003FA5BA /* CountingDataStore.swift in Sources */,
+				4C00DD312E39708F003FA5BA /* TestMapBase.swift in Sources */,
 				B6F7CBFD2CC2EAF500C35C64 /* DismissButtonStyleTests.swift in Sources */,
 				B6F7CBFE2CC2EAF500C35C64 /* AEPImageTests.swift in Sources */,
 				B6F7CBFF2CC2EAF500C35C64 /* AEPTextTypeTests.swift in Sources */,
 				B6F7CC002CC2EAF500C35C64 /* AEPTextTests.swift in Sources */,
 				B6F7CC012CC2EAF500C35C64 /* SmallImageTemplateTests.swift in Sources */,
 				B6F7CC022CC2EAF500C35C64 /* AEPDismissButtonTests.swift in Sources */,
-				4C075D742DDE85540082B66C /* TestElement.swift in Sources */,
 				B6F7CC042CC2EAF500C35C64 /* ContentCardUITests.swift in Sources */,
 				4C55DB912E303BDE00379AF4 /* MessagingTestConstants.swift in Sources */,
 				B6F7CC052CC2EAF500C35C64 /* AEPButtonTests.swift in Sources */,
 				2469A5DC27445CAF00E56457 /* MockLaunchRulesEngine.swift in Sources */,
 				2469A5E7274C0FA900E56457 /* MessagingRulesEngine+CachingTests.swift in Sources */,
-				4C075D722DDE83D20082B66C /* PersistenceStoreBaseTests.swift in Sources */,
 				24CA4BC32B6179F800D16369 /* ContentTypeTests.swift in Sources */,
 				243EA6CB273325A000195945 /* FullscreenMessage+MessageTests.swift in Sources */,
 				248BD9CC28BD56B300C49B94 /* PropositionPayloadTests.swift in Sources */,
@@ -3166,10 +3183,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4C00DD1F2E396EEE003FA5BA /* LiveActivityOrigin.swift in Sources */,
 				B61BDAE92DA5EA43007FE12E /* LiveActivityAttributes.swift in Sources */,
 				B61BDAEA2DA5EA43007FE12E /* LiveActivityData.swift in Sources */,
 				B6471C7B2E00B0CB0013F127 /* LiveActivityDebuggable.swift in Sources */,
-				4C0111D72DB30FD900996757 /* LiveActivityOrigin.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -3392,7 +3409,7 @@
 		};
 		091881F02A16BAE400615481 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 8D7745B1452107BAE150E518 /* Pods-MessagingDemoAppSwiftUI.release.xcconfig */;
+			baseConfigurationReference = 4CABD26A309D80F87A46AEC6 /* Pods-MessagingDemoAppSwiftUI.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -3458,7 +3475,7 @@
 		};
 		2414ED972899BA0A0036D505 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 815925477A42C1BB986AD2BA /* Pods-MessagingDemoAppObjC.release.xcconfig */;
+			baseConfigurationReference = A2F85182A84878F206DE6C24 /* Pods-MessagingDemoAppObjC.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -3590,7 +3607,7 @@
 		};
 		24B071B729072E9900F4B18A /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 71895CC75A7A5B934C60718F /* Pods-E2EFunctionalTestApp.debug.xcconfig */;
+			baseConfigurationReference = 1A824308C918941DF20FFF30 /* Pods-E2EFunctionalTestApp.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -3652,7 +3669,7 @@
 		};
 		92085994251BEB7300B9C65A /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 6346827F4BC239DF7DDFD044 /* Pods-MessagingDemoApp.debug.xcconfig */;
+			baseConfigurationReference = E6D75F91B3869398A987E828 /* Pods-MessagingDemoApp.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "";
@@ -3947,7 +3964,7 @@
 		};
 		9296BA8A2537BFC0002C88F7 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 6912F64FC8C8BFAF5ACD8EF0 /* Pods-UnitTests.release.xcconfig */;
+			baseConfigurationReference = E88F75514F781640AD3C1EE3 /* Pods-UnitTests.release.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = FKGEE875K4;
@@ -4033,7 +4050,7 @@
 		};
 		92FC58822636840C005BAE02 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7F70E88849D525557B4248E5 /* Pods-FunctionalTests.release.xcconfig */;
+			baseConfigurationReference = 60B20D9F159992C4ABCF72F5 /* Pods-FunctionalTests.release.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = FKGEE875K4;
